@@ -11,6 +11,7 @@
     <modules>
         <module>Kafka Basics</module>
         <module>Kafka Producer Wikimedia</module>
+        <module>Kafka Consumer Opensearch</module>
     </modules>
 
     <properties>
